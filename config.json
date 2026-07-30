@@ -1,0 +1,12 @@
+{
+    "input_file_name" : "data.xlsx",
+    "exp_round" : 3,
+
+    "input_columns" :["P1_salt", "P2_CMC", "P3_Zn", "P4_Ratio"],
+    
+    "output_columns" : ["Conductivity", "Window", "Impedance"],
+    
+    "output_weights" : [1, 1, 1],
+    "acquisition_function_weights" : [4, 3, 2, 1],
+    "use_gpy": true 
+}
